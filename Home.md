@@ -1,4 +1,4 @@
-Welcome to the Blog To Game Framework wiki!
+# Welcome to the Blog To Game Framework wiki!
 
 This is the system I used to create [In My Mind](https://charliethegoldfish.itch.io/in-my-mind) - an autobiographical experience about living with bipolar. 
 
