@@ -7,7 +7,7 @@ The main things we're going to be using are:
 2. **DialogHolder** also under **GameControl**
 3. **GameUI**
 
-This project comes already setup with trigger warnings for suicide, self harm, eating disorders and withdrawals. If you want to add some of your own or tweak these please check out this section.
+This project comes already setup with trigger warnings for suicide, self harm, eating disorders and withdrawals. If you want to add some of your own or tweak these please check out this [section](https://github.com/charliethegoldfish/BlogToGameFramework/wiki/Custom-Trigger-Warnings).
 
 It also comes setup with two fonts - Arial and Open Dyslexic. If you'd like to add more, please check out this section.
 
