@@ -20,3 +20,7 @@ Let's head on over to the **TextLoader**. There are two fields we want to use in
 Put the home url of your blog into Main Url, and then fill in the direct urls for each post into the Url's to Load section. Then all you need to do is hit the "Load Posts" button. Head over to the **DialogHolder** object to check if your posts have been loaded in correctly, and be sure to apply changes to the prefab if you're happy with it. It should look something like the image below.
 
 ![Dialog Holder](https://github.com/charliethegoldfish/BlogToGameFramework/blob/master/Wiki_Images/DialogHolder.PNG)
+
+The game itself is all setup and ready to go so all you have to do is hit play to see it in action!
+
+There is totally more customising you can do with the in game models, the UI sprites etc. Change as little or as much as you like. The idea of this is to help everyone quickly turn their blogs into interactive experiences.
