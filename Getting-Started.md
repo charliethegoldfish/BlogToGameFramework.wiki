@@ -12,3 +12,6 @@ This project comes already setup with trigger warnings for suicide, self harm, e
 It also comes setup with two fonts - Arial and Open Dyslexic. If you'd like to add more, please check out this [section](https://github.com/charliethegoldfish/BlogToGameFramework/wiki/Custom-Fonts).
 
 Now let's move on to how you can get your content into the game!
+
+Let's head on over to the **TextLoader**. There are two fields we want to use in it. URL's to Load and Main Url. You can see them highlighted in the pic below.
+
