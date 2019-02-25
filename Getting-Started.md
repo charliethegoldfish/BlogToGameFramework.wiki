@@ -1,5 +1,7 @@
 # Getting Started!
 
+**TW this project and wiki mentions self harm, suicide, eating disorders and withdrawals**
+
 First of all, load up the project and the MainScene. Now have a bit of a look around to get your bearings. 
 
 The main things we're going to be using are: 
