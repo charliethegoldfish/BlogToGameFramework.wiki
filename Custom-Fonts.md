@@ -46,6 +46,24 @@ Let's pretend we want to add the new font Telegrama.
 SaveController.instance.settings.setBool("Font_Telegrama", false);
 ```
 
-6. Now, we need to add in a toggle so we can change the font in game. Head on over to our toggle settings area.
+6. Next we want to add an actual toggle in the game so we can change the font! Locate the **TextOptions** object under **GameUI**.
+
+![Text Options Highlighted](https://github.com/charliethegoldfish/BlogToGameFramework/blob/master/Wiki_Images/GameUI_TextOptions.PNG)
+
+9. Turn on the **TextOptions** object and you should be able to see the screen below.
+
+![font screen](https://github.com/charliethegoldfish/BlogToGameFramework/blob/master/Wiki_Images/TextOptions_Screen.PNG)
+
+8. Take a look inside the **TextOptions** object and you'll find the toggles for the two fonts we already have.
+
+![font toggles](https://github.com/charliethegoldfish/BlogToGameFramework/blob/master/Wiki_Images/GameUI_TextOptionsHighlighted.png)
+
+9. Now duplicate one of them and change it's name to the font you're adding. In this case we're going to call it Telegrama.
+
+10. We also want to change the label on the toggle so it says "Telegrama" in game.
+
+![Font Toggle Label](https://github.com/charliethegoldfish/BlogToGameFramework/blob/master/Wiki_Images/TextOptions_Label.PNG)
+
+?. Now, we need to add in a toggle so we can change the font in game. Head on over to our toggle settings area.
 
 ![Toggle Settings Highlighted](https://github.com/charliethegoldfish/BlogToGameFramework/blob/master/Wiki_Images/MenuController_ToggleSettingsHighlighted.png)
