@@ -72,7 +72,7 @@ SaveController.instance.settings.setBool("Font_Telegrama", false);
 
 ![Toggle Action](https://github.com/charliethegoldfish/BlogToGameFramework/blob/master/Wiki_Images/FontAction_highlighted.png)
 
-13. Click on the above highlighted area to select what action we want to occur when the toggle is clicked on. We want to call that function we wrote earlier!
+13. Click on the above highlighted area to select what action we want to occur when the toggle is clicked on. We want to call that function we wrote earlier! Make sure you are picking from the _Dynamic Bool_ section, as these are the ones that will pass in the toggle bool value we want.
 
 ![Toggle Action Select](https://github.com/charliethegoldfish/BlogToGameFramework/blob/master/Wiki_Images/TextOptions_Selection.png)
 
@@ -85,3 +85,9 @@ SaveController.instance.settings.setBool("Font_Telegrama", false);
 16. We still have one more thing to do though. While you can go ahead and load up the game and watch the fonts change, these changes won't be saved properly yet. We need to setup the settings for the new toggle we have added. Go ahead and locate the **Toggle Settings** in the **MenuController**.
 
 ![Toggle Settings Highlighted](https://github.com/charliethegoldfish/BlogToGameFramework/blob/master/Wiki_Images/MenuController_ToggleSettingsHighlighted.png)
+
+17. We want to add a new toggle setting like below. Call it _Font_Telegrama_ and hook up that toggle we just setup earlier.
+
+![Toggle Settings](https://github.com/charliethegoldfish/BlogToGameFramework/blob/master/Wiki_Images/ToggleSettings.PNG)
+
+Now we're done!!
