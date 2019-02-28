@@ -76,6 +76,12 @@ SaveController.instance.settings.setBool("Font_Telegrama", false);
 
 ![Toggle Action Select](https://github.com/charliethegoldfish/BlogToGameFramework/blob/master/Wiki_Images/TextOptions_Selection.png)
 
-?. Now, we need to add in a toggle so we can change the font in game. Head on over to our toggle settings area.
+14. Before we hit apply on this prefab there is one more step we need to take. We need to update our list of stored text objects so that we update them all when we change fonts. So locate this button below in the **MenuController** and hit it.
+
+![Find Text Objects Button](https://github.com/charliethegoldfish/BlogToGameFramework/blob/master/Wiki_Images/Menucontroller_buttonsHighlighted.png)
+
+15. Hit apply on the prefab so we don't lose any of our changes!
+
+16. We still have one more thing to do though. While you can go ahead and load up the game and watch the fonts change, these changes won't be saved properly yet. We need to setup the settings for the new toggle we have added. Go ahead and locate the **Toggle Settings** in the **MenuController**.
 
 ![Toggle Settings Highlighted](https://github.com/charliethegoldfish/BlogToGameFramework/blob/master/Wiki_Images/MenuController_ToggleSettingsHighlighted.png)
