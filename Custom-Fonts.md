@@ -12,7 +12,7 @@ Let's pretend we want to add the new font Telegrama.
 
 ![New font](https://github.com/charliethegoldfish/BlogToGameFramework/blob/master/Wiki_Images/MenuController_FontsNew.PNG)
 
-3. Next we need to write a bit of code so that we can change the fonts in game. Let's take a look at what the code is for changing to Open Dyslexic.
+3. Next we need to write a bit of code so that we can change the fonts in game. Let's take a look at what the code is for changing to Open Dyslexic. (This can be found in the MenuController script)
 
 ```c#
     public void changeFontToDyslexic(bool selected)
@@ -63,6 +63,18 @@ SaveController.instance.settings.setBool("Font_Telegrama", false);
 10. We also want to change the label on the toggle so it says "Telegrama" in game.
 
 ![Font Toggle Label](https://github.com/charliethegoldfish/BlogToGameFramework/blob/master/Wiki_Images/TextOptions_Label.PNG)
+
+11. The UI should now be looking something like this
+
+![Font UI](https://github.com/charliethegoldfish/BlogToGameFramework/blob/master/Wiki_Images/TextOptions_Screen02.PNG)
+
+12. Lastly for this toggle setup is making sure we have the right function hooked up for when you click on it. Click on the Telegrama (or whatever you named your font) object and then find the **On Value Changed** section.
+
+![Toggle Action](https://github.com/charliethegoldfish/BlogToGameFramework/blob/master/Wiki_Images/FontAction_highlighted.png)
+
+13. Click on the above highlighted area to select what action we want to occur when the toggle is clicked on. We want to call that function we wrote earlier!
+
+![Toggle Action Select](https://github.com/charliethegoldfish/BlogToGameFramework/blob/master/Wiki_Images/TextOptions_Selection.png)
 
 ?. Now, we need to add in a toggle so we can change the font in game. Head on over to our toggle settings area.
 
