@@ -14,7 +14,7 @@ Let's pretend we want to add the new font Telegrama.
 
 3. Next we need to write a bit of code so that we can change the fonts in game. Let's take a look at what the code is for changing to Open Dyslexic.
 
-```
+```c#
     public void changeFontToDyslexic(bool selected)
     {
         if(!selected) return;
@@ -28,7 +28,7 @@ Let's pretend we want to add the new font Telegrama.
 
 4. So we need to write something fairly similar to that.
 
-```
+```c#
     public void changeFontToTelegrama(bool selected)
     {
         if(!selected) return;
@@ -42,7 +42,7 @@ Let's pretend we want to add the new font Telegrama.
 ```
 
 5. Then we need to just add this line into the other two functions that change the fonts.
-```
+```c#
 SaveController.instance.settings.setBool("Font_Telegrama", false);
 ```
 
