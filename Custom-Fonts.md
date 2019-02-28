@@ -90,4 +90,6 @@ SaveController.instance.settings.setBool("Font_Telegrama", false);
 
 ![Toggle Settings](https://github.com/charliethegoldfish/BlogToGameFramework/blob/master/Wiki_Images/ToggleSettings.PNG)
 
+18. Lastly hit apply on the **GameUI** prefab and that's it!
+
 Now we're done!!
