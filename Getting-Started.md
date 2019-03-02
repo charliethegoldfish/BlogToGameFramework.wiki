@@ -23,7 +23,13 @@ Let's head on over to the **TextLoader**. There are two fields we want to use in
 
 ![Text Loader](https://github.com/charliethegoldfish/BlogToGameFramework/blob/master/Wiki_Images/TextLoader_painted.PNG)
 
-Put the home url of your blog into Main Url, and then fill in the direct urls for each post into the Url's to Load section. Then all you need to do is hit the "Load Posts" button. Head over to the **DialogHolder** object to check if your posts have been loaded in correctly, and be sure to apply changes to the prefab if you're happy with it. It should look something like the image below.
+Put the home url of your blog into Main Url, and then fill in the direct urls for each post into the Url's to Load section. 
+
+Then all you need to do is hit the "Load Posts" button. 
+
+![Load Posts](https://github.com/charliethegoldfish/BlogToGameFramework/blob/master/Wiki_Images/TextLoader_loadPosts.png)
+
+Head over to the **DialogHolder** object to check if your posts have been loaded in correctly, and be sure to apply changes to the prefab if you're happy with it. It should look something like the image below.
 
 ![Dialog Holder](https://github.com/charliethegoldfish/BlogToGameFramework/blob/master/Wiki_Images/DialogHolder.PNG)
 
