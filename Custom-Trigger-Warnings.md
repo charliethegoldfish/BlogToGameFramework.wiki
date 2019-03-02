@@ -1,5 +1,7 @@
 # Custom Trigger Warnings
 
+**TW this project and wiki mentions self harm, suicide, eating disorders and withdrawals**
+
 So you want to add some more trigger warnings, or just want to be able to filter more stuff out of your game. Brilliant! Let me show you how to do just that!
 
 Let's pretend we want to add a new trigger warning for knives.
@@ -35,3 +37,6 @@ Let's pretend we want to add a new trigger warning for knives.
 2. Time to add in the search parameters for the new trigger! We want to add all the words we want to pickup and tag as that trigger/filter. So for knives, we want both the word knife and knives.
 
 ![Triggers to filter](https://github.com/charliethegoldfish/BlogToGameFramework/blob/master/Wiki_Images/TriggersToFilter.PNG)
+
+3. Now that we've defined what triggers to look out for, we need to load all our blog data in again. So go ahead and hit the **Load Posts** button.
+
