@@ -40,3 +40,10 @@ Let's pretend we want to add a new trigger warning for knives.
 
 3. Now that we've defined what triggers to look out for, we need to load all our blog data in again. So go ahead and hit the **Load Posts** button.
 
+![Load Posts](https://github.com/charliethegoldfish/BlogToGameFramework/blob/master/Wiki_Images/TextLoader_loadPosts.png)
+
+4. Let's head on over to the **DialogHolder** object to see if our posts have correctly picked up our new trigger warning. As we can see below the new trigger has been assigned correctly.
+
+![New Trigger](https://github.com/charliethegoldfish/BlogToGameFramework/blob/master/Wiki_Images/DialogHolder_NewTrigger.PNG)
+
+5. Let's hit apply on the **TextLoader** and **DialogHolder** objects and move on to assigning some toggles to actually filter them out in game.
