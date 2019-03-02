@@ -7,3 +7,5 @@ I've decided to release the entire project so that all you have to do is plugin 
 So far this system supports blogs hosted on Squarespace and Tumblr. Depending on demand I may introduce more!
 
 This wiki will help get you started on your journey to releasing a game with it!
+
+Feel free to hit me up over on Twitter (@charlietheGfish) if you have any problems/feature requests!
