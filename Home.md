@@ -8,4 +8,4 @@ So far this system supports blogs hosted on Squarespace and Tumblr. Depending on
 
 This wiki will help get you started on your journey to releasing a game with it!
 
-Feel free to hit me up over on Twitter ([https://twitter.com/charlietheGfish](@charlietheGfish)) if you have any problems/feature requests!
+Feel free to hit me up over on Twitter ([@charlietheGfish](https://twitter.com/charlietheGfish)) if you have any problems/feature requests!
