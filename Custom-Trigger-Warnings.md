@@ -74,15 +74,19 @@ Let's pretend we want to add a new trigger warning for knives.
     }
 ```
 
-10. Now we want to add add the physical toggles we're going to be using in game. There are two screens they appear on, both under **GameUI**. They are "FilterOptions" and "FilterOptionsToGame". Turn on one of them and it should look like below.
+10. Now we want to add add the physical toggles we're going to be using in game. There are two screens they appear on, both under **GameUI**. They are "FilterOptions" and "FilterOptionsToGame".
 
-**Insert Filters Pic**
+![Filters](https://github.com/charliethegoldfish/BlogToGameFramework/blob/master/Wiki_Images/FilterOptions.PNG)
 
-11. Now duplicate one of the trigger warning toggles and name it according to your new trigger warning. Be sure of the order it is in so that it appears in the correct place in the UI.
+11. Turn on one of them and it should look like below.
+
+![Trigger Filter Screen](https://github.com/charliethegoldfish/BlogToGameFramework/blob/master/Wiki_Images/TriggersScreen.PNG)
+
+12. Now duplicate one of the trigger warning toggles and name it according to your new trigger warning. Be sure of the order it is in so that it appears in the correct place in the UI.
 
 ![Triggers Order](https://github.com/charliethegoldfish/BlogToGameFramework/blob/master/Wiki_Images/TriggersOrder.PNG)
 
-12. Now change the label under the toggle to reflect your new trigger warning as well.
+13. Now change the label under the toggle to reflect your new trigger warning as well.
 
 ![Label](https://github.com/charliethegoldfish/BlogToGameFramework/blob/master/Wiki_Images/TriggerWarning_label.PNG)
 
@@ -90,12 +94,26 @@ It should now look like this:
 
 ![Trigger Screen](https://github.com/charliethegoldfish/BlogToGameFramework/blob/master/Wiki_Images/TriggersScreen_new.PNG)
 
-13. Finally for this toggle we want to hook up the function that will get called when it's used. Locate the toggle itself and the section where we can pick the function to call.
+14. Finally for this toggle we want to hook up the function that will get called when it's used. Locate the toggle itself and the section where we can pick the function to call.
 
 ![Toggle Action](https://github.com/charliethegoldfish/BlogToGameFramework/blob/master/Wiki_Images/Trigger_Action.PNG)
 
-14. Then pick that function we just wrote, making sure we pick it from the Dynamic Bool list.
+15. Then pick that function we just wrote, making sure we pick it from the Dynamic Bool list.
 
 ![Toggle Action Pick](https://github.com/charliethegoldfish/BlogToGameFramework/blob/master/Wiki_Images/Trigger_ActionChoose.png)
 
-15. That's it for this toggle, hit apply and then follow the same steps to add a new toggle to the other screen!
+16. That's it for this toggle, hit apply and then follow the same steps (11 - 15) to add a new toggle to the other screen!
+
+17. Time to setup the toggle settings. Locate the **Toggle Settings** section on the **GameUI** object.
+
+![Toggle Settings](https://github.com/charliethegoldfish/BlogToGameFramework/blob/master/Wiki_Images/MenuController_ToggleSettingsHighlighted.png)
+
+18. Add in a new toggle setting and call it "Knives" or whatever you've called your new trigger warning. Make sure you hook up both toggles from the two screens into it like below.
+
+![Filter Toggle Settings](https://github.com/charliethegoldfish/BlogToGameFramework/blob/master/Wiki_Images/Filter_ToggleSettings.PNG)
+
+19. Now because we've added some more toggles, we have new text elements that need to be stored so the game can change fonts. This is super easy to do. On the **GameUI** object find the button "Find Text Objects" and go ahead and hit that!
+
+![Find Text Objects](https://github.com/charliethegoldfish/BlogToGameFramework/blob/master/Wiki_Images/Menucontroller_buttonsHighlighted.png)
+
+20. Now just hit apply on the **GameUI** prefab and we're done!
