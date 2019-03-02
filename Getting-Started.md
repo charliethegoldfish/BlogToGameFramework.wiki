@@ -11,6 +11,10 @@ The main things we're going to be using are:
 
 This project comes already setup with trigger warnings for suicide, self harm, eating disorders and withdrawals. If you want to add some of your own or tweak these please check out this [section](https://github.com/charliethegoldfish/BlogToGameFramework/wiki/Custom-Trigger-Warnings).
 
+To make use of the trigger warnings being tagged on a post, that post needs to have "Trigger Warning: " up the top followed by which ever triggers are relevant. Just like the picture below.
+
+![Blog Post](https://github.com/charliethegoldfish/BlogToGameFramework/blob/master/Wiki_Images/TriggerWarning_BlogPost.PNG)
+
 It also comes setup with two fonts - Arial and Open Dyslexic. If you'd like to add more, please check out this [section](https://github.com/charliethegoldfish/BlogToGameFramework/wiki/Custom-Fonts).
 
 Now let's move on to how you can get your content into the game!
