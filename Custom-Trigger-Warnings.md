@@ -34,21 +34,21 @@ Let's pretend we want to add a new trigger warning for knives.
 
 ![Trigger Filter List](https://github.com/charliethegoldfish/BlogToGameFramework/blob/master/Wiki_Images/TextLoader_triggers.PNG)
 
-2. Time to add in the search parameters for the new trigger warning! We want to add all the words we want to pickup and tag as that trigger/filter. So for knives, we want both the word knife and knives.
+4. Time to add in the search parameters for the new trigger warning! We want to add all the words we want to pickup and tag as that trigger/filter. So for knives, we want both the word knife and knives.
 
 ![Triggers to filter](https://github.com/charliethegoldfish/BlogToGameFramework/blob/master/Wiki_Images/TriggersToFilter.PNG)
 
-3. Now that we've defined what triggers to look out for, we need to load all our blog data in again. So go ahead and hit the **Load Posts** button.
+5. Now that we've defined what triggers to look out for, we need to load all our blog data in again. So go ahead and hit the **Load Posts** button.
 
 ![Load Posts](https://github.com/charliethegoldfish/BlogToGameFramework/blob/master/Wiki_Images/TextLoader_loadPosts.png)
 
-4. Let's head on over to the **DialogHolder** object to see if our posts have correctly picked up our new trigger warning. As we can see below the new trigger has been assigned correctly.
+6. Let's head on over to the **DialogHolder** object to see if our posts have correctly picked up our new trigger warning. As we can see below the new trigger has been assigned correctly.
 
 ![New Trigger](https://github.com/charliethegoldfish/BlogToGameFramework/blob/master/Wiki_Images/DialogHolder_NewTrigger.PNG)
 
-5. Let's hit apply on the **TextLoader** and **DialogHolder** objects and move on to assigning some toggles to actually filter them out in game.
+7. Let's hit apply on the **TextLoader** and **DialogHolder** objects and move on to assigning some toggles to actually filter them out in game.
 
-6. We need to write a bit more code for this last part. Locate the **MenuController** script and you should be able to find a section labelled "Trigger Settings". Let's take a look at the function we use for setting the withdrawals trigger.
+8. We need to write a bit more code for this last part. Locate the **MenuController** script and you should be able to find a section labelled "Trigger Settings". Let's take a look at the function we use for setting the withdrawals trigger.
 
 ```c#
     public void setWithdrawalsTrigger(bool filterOut)
@@ -61,7 +61,7 @@ Let's pretend we want to add a new trigger warning for knives.
     }
 ```
 
-7. So let's write a new function for knives. It should look something like below, with "Knives" being whatever you've called your new trigger warning.
+9. So let's write a new function for knives. It should look something like below, with "Knives" being whatever you've called your new trigger warning.
 
 ```c#
     public void setKnivesTrigger(bool filterOut)
@@ -73,3 +73,29 @@ Let's pretend we want to add a new trigger warning for knives.
         RelayCentre.postMessage(Message.TriggerFilterUpdated);
     }
 ```
+
+10. Now we want to add add the physical toggles we're going to be using in game. There are two screens they appear on, both under **GameUI**. They are "FilterOptions" and "FilterOptionsToGame". Turn on one of them and it should look like below.
+
+**Insert Filters Pic**
+
+11. Now duplicate one of the trigger warning toggles and name it according to your new trigger warning. Be sure of the order it is in so that it appears in the correct place in the UI.
+
+![Triggers Order](https://github.com/charliethegoldfish/BlogToGameFramework/blob/master/Wiki_Images/TriggersOrder.PNG)
+
+12. Now change the label under the toggle to reflect your new trigger warning as well.
+
+![Label](https://github.com/charliethegoldfish/BlogToGameFramework/blob/master/Wiki_Images/TriggerWarning_label.PNG)
+
+It should now look like this:
+
+![Trigger Screen](https://github.com/charliethegoldfish/BlogToGameFramework/blob/master/Wiki_Images/TriggersScreen_new.PNG)
+
+13. Finally for this toggle we want to hook up the function that will get called when it's used. Locate the toggle itself and the section where we can pick the function to call.
+
+![Toggle Action](https://github.com/charliethegoldfish/BlogToGameFramework/blob/master/Wiki_Images/Trigger_Action.PNG)
+
+14. Then pick that function we just wrote, making sure we pick it from the Dynamic Bool list.
+
+![Toggle Action Pick](https://github.com/charliethegoldfish/BlogToGameFramework/blob/master/Wiki_Images/Trigger_ActionChoose.png)
+
+15. That's it for this toggle, hit apply and then follow the same steps to add a new toggle to the other screen!
